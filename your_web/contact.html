@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Riyality Softwares</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { background-color: #000; color: white; scroll-behavior: smooth; }
+    .navbar { background-color: rgba(0, 0, 0, 0.9); }
+    .text-gradient { background: linear-gradient(45deg, pink, skyblue); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .nav-link:hover { color: pink !important; transition: color 0.3s ease; }
+    .btn-gradient { background: linear-gradient(45deg, pink, skyblue); color: black; border: none; transition: all 0.3s ease; }
+    .btn-gradient:hover { transform: scale(1.05); opacity: 0.9; }
+    .hover-scale { transition: transform 0.4s ease, box-shadow 0.4s ease; }
+    .hover-scale:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(255, 192, 203, 0.5); }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-gradient" href="index.html">Riyality Softwares</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="courses.html">Courses</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="py-5 mt-5" style="background: linear-gradient(to right, #000, #111);">
+    <div class="container">
+      <h2 class="text-gradient fw-bold mb-5 text-center">Get in Touch</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form class="bg-dark p-4 rounded shadow">
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <label for="gender" class="form-label">Gender</label>
+              <select class="form-control" id="gender" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="mobile" class="form-label">Mobile Number</label>
+              <input type="tel" class="form-control" id="mobile" placeholder="Your Mobile Number" required>
+            </div>
+            <div class="mb-3">
+              <label for="course" class="form-label">Which Course</label>
+              <input type="text" class="form-control" id="course" placeholder="Course you are interested in" required>
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gradient btn-lg">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+
+<!-- Add margin-top to separate from the form -->
+<div class="container mt-5" style="max-width: 600px;">
+  <h3>Riyality Softwares - Pandharpur Office</h3>
+  <p>Address: Pandharpur, Solapur</p>
+  <p>Email: <a href="mailto:riyalitysoftware@gmail.com" class="text-decoration-none text-info">riyalitysoftware@gmail.com</a></p>
+  <p>Phone: <a href="tel:+918080851891" class="text-decoration-none text-info">+91 8080 851 891</a></p>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.452666979745!2d75.3268428150688!3d17.67901198817667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc25b2186a09981%3A0xc4f2bdb8d7a6eb11!2sPandharpur%2C%20Maharashtra%20413405!5e0!3m2!1sen!2sin!4v1691581832747!5m2!1sen!2sin"
+    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+
+
+</section>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
